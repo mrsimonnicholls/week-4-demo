@@ -1,0 +1,18 @@
+[
+    {
+        "title" : "My First Blog",
+        "post" : "This is my first post.",
+        "image" : "image-1.png"
+    },
+    {
+        "title" : "The Second blog post",
+        "post": "This is my second post.",
+        "image" : "image-1.png"
+    },
+    {
+        "title" : "The Third blog post",
+        "post": "<p>This is my third post.</p><p> hkdsdjsfh sjhfkj sdhkj hsdkjdsf jsddjks hkjhsdfkjf hksdjhk jkj kdfjkhsdf dk hsk hdsk.</p>",
+        "image" : "image-1.png"
+    }
+
+]
